@@ -1,10 +1,11 @@
 ---
 image: /assets/images/clients/aed_icon.png
-title: Prévention d'un incendie
-summary: Le risque imminent est levé tout en permettant une augmentation de l'énergie produite de 17%
-missions: [Audit, Project Ownership]
-domains: [Dependability, Electronic Engineering]
+title: "Evitement incendie électrique imminent générateur 600kW"
+summary: >-
+    Suppression d’un risque d’incendie électrique sur usine de méthanisation par expertise et obligation faite au fournisseur de reprendre à sa charge les désordres (30k€).
+tags: [consulting, risk-management]
 ---
+
 <ul>
     <li>mise en évidence de risques élevés dans l'installation d'un méthaniseur</li>
     <li>les travaux de mise à niveau sont réalisés en urgence et entièrement remboursés (25k€)</li>
