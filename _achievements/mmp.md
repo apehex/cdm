@@ -1,14 +1,14 @@
 ---
 image: /assets/images/clients/mmp_icon.png
-title: Restructuration du groupe Europe
-summary: Diminution des temps d'arrêt de 60% et augmentation du CA de 32 à 52M€.
-missions: [Project Support]
-domains: [Dependability, Efficiency]
+title: MMP
+summary: >-
+    Croissance du CA malgré la coactivité d’un chantier de restructuration industrielle impactant 30% de la surface usine.
+tags: [consulting, project-support]
 ---
+
 <ul>
-    <li>Diminué le temps d’arrêt de 6,24% à 2,60%</li>
-    <li>Augmentation du temps de couverture de 25621h à 31000h</li>
-    <li>Réduit les dépenses en maintenance de 316 k€ à 200 k€ = 37%</li>
-    <li>activité maintenue pendant les travaux d'extension</li>
-    <li>CA passe de 32M€ à 52M€</li>
+	<li>Reconstruction usine, démolition 2000m², reconstruction 4000m²</li>
+	<li>Réorganisation des flux internes</li>
+	<li>Légère augmentation du CA malgré la coactivité avec le chantier de restructuration du site France</li>
+	<li>CA a quasi doublé (de 34 à 57M€) à effectif constant suite réorganisation physique, opérationnelle, et automatisation par déspécialisation des tâches.</li>
 </ul>
