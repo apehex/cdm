@@ -1,16 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
-    <loc>http://c-dm.fr/fr/expertise/a-propos/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/expertise/a-propos/" /><changefreq>weekly</changefreq>
-  </url><url>
     <loc>http://c-dm.fr/fr/conseil/a-propos/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/conseil/a-propos/" /><changefreq>weekly</changefreq>
+  </url><url>
+    <loc>http://c-dm.fr/fr/expertise/a-propos/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/expertise/a-propos/" /><changefreq>weekly</changefreq>
   </url><url>
     <loc>http://c-dm.fr/fr/expertise/votre-situation/action-en-justice/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/expertise/votre-situation/action-en-justice/" /><changefreq>weekly</changefreq>
   </url><url>
     <loc>http://c-dm.fr/fr/conseil/mes-services/assistance-a-projet/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/conseil/mes-services/assistance-a-projet/" /><changefreq>weekly</changefreq>
   </url><url>
     <loc>http://c-dm.fr/fr/conseil/mes-competences/assistance-maitrise-d-ouvrage/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/conseil/mes-competences/assistance-maitrise-d-ouvrage/" /><changefreq>weekly</changefreq>
-  </url><url>
-    <loc>http://c-dm.fr/fr/blog/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/blog/" /><changefreq>weekly</changefreq>
   </url><url>
     <loc>http://c-dm.fr/fr/expertise/votre-situation/defaillance/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/expertise/votre-situation/defaillance/" /><changefreq>weekly</changefreq>
   </url><url>
@@ -24,9 +22,9 @@
   </url><url>
     <loc>http://c-dm.fr/fr/conseil/votre-situation/elaboration/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/conseil/votre-situation/elaboration/" /><changefreq>weekly</changefreq>
   </url><url>
-    <loc>http://c-dm.fr/fr/expertise/mes-competences/enr-genie-climatique/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/expertise/mes-competences/enr-genie-climatique/" /><changefreq>weekly</changefreq>
-  </url><url>
     <loc>http://c-dm.fr/fr/conseil/mes-competences/enr-genie-climatique/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/conseil/mes-competences/enr-genie-climatique/" /><changefreq>weekly</changefreq>
+  </url><url>
+    <loc>http://c-dm.fr/fr/expertise/mes-competences/enr-genie-climatique/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/expertise/mes-competences/enr-genie-climatique/" /><changefreq>weekly</changefreq>
   </url><url>
     <loc>http://c-dm.fr/fr/expertise/mes-services/expert-de-partie-au-litige/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/expertise/mes-services/expert-de-partie-au-litige/" /><changefreq>weekly</changefreq>
   </url><url>
@@ -40,23 +38,23 @@
   </url><url>
     <loc>http://c-dm.fr/fr/conseil/mes-competences/gestion-des-risques/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/conseil/mes-competences/gestion-des-risques/" /><changefreq>weekly</changefreq>
   </url><url>
-    <loc>http://c-dm.fr/fr/expertise/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/expertise/" /><changefreq>weekly</changefreq>
-  </url><url>
     <loc>http://c-dm.fr/fr/conseil/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/conseil/" /><changefreq>weekly</changefreq>
+  </url><url>
+    <loc>http://c-dm.fr/fr/expertise/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/expertise/" /><changefreq>weekly</changefreq>
   </url><url>
     <loc>http://c-dm.fr/fr/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/" /><changefreq>weekly</changefreq>
   </url><url>
-    <loc>http://c-dm.fr/fr/expertise/mes-competences/maintenance/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/expertise/mes-competences/maintenance/" /><changefreq>weekly</changefreq>
-  </url><url>
     <loc>http://c-dm.fr/fr/conseil/mes-competences/maintenance/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/conseil/mes-competences/maintenance/" /><changefreq>weekly</changefreq>
+  </url><url>
+    <loc>http://c-dm.fr/fr/expertise/mes-competences/maintenance/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/expertise/mes-competences/maintenance/" /><changefreq>weekly</changefreq>
   </url><url>
     <loc>http://c-dm.fr/fr/expertise/mes-competences/mediation-et-conciliation/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/expertise/mes-competences/mediation-et-conciliation/" /><changefreq>weekly</changefreq>
   </url><url>
     <loc>http://c-dm.fr/fr/politique-de-confidentialite/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/politique-de-confidentialite/" /><changefreq>weekly</changefreq>
   </url><url>
-    <loc>http://c-dm.fr/fr/expertise/mes-competences/procedes-industriels/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/expertise/mes-competences/procedes-industriels/" /><changefreq>weekly</changefreq>
-  </url><url>
     <loc>http://c-dm.fr/fr/conseil/mes-competences/procedes-industriels/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/conseil/mes-competences/procedes-industriels/" /><changefreq>weekly</changefreq>
+  </url><url>
+    <loc>http://c-dm.fr/fr/expertise/mes-competences/procedes-industriels/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/expertise/mes-competences/procedes-industriels/" /><changefreq>weekly</changefreq>
   </url><url>
     <loc>http://c-dm.fr/fr/conseil/votre-situation/reception/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/conseil/votre-situation/reception/" /><changefreq>weekly</changefreq>
   </url><url>
@@ -66,19 +64,17 @@
   </url><url>
     <loc>http://c-dm.fr/fr/conseil/mes-services/surete-de-fonctionnement/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/conseil/mes-services/surete-de-fonctionnement/" /><changefreq>weekly</changefreq>
   </url><url>
-    <loc>http://c-dm.fr/fr/expertise/mes-competences/</loc><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/votre-situation/" /><changefreq>weekly</changefreq>
+    <loc>http://c-dm.fr/fr/conseil/votre-situation/</loc><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-services/" /><changefreq>weekly</changefreq>
   </url><url>
-    <loc>http://c-dm.fr/fr/expertise/mes-services/</loc><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/votre-situation/" /><changefreq>weekly</changefreq>
+    <loc>http://c-dm.fr/fr/conseil/mes-competences/</loc><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-services/" /><changefreq>weekly</changefreq>
   </url><url>
-    <loc>http://c-dm.fr/fr/expertise/votre-situation/</loc><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/votre-situation/" /><changefreq>weekly</changefreq>
+    <loc>http://c-dm.fr/fr/conseil/mes-services/</loc><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-services/" /><changefreq>weekly</changefreq>
   </url><url>
-    <loc>http://c-dm.fr/fr/conseil/mes-competences/</loc><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/votre-situation/" /><changefreq>weekly</changefreq>
+    <loc>http://c-dm.fr/fr/expertise/votre-situation/</loc><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-services/" /><changefreq>weekly</changefreq>
   </url><url>
-    <loc>http://c-dm.fr/fr/conseil/mes-services/</loc><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/votre-situation/" /><changefreq>weekly</changefreq>
+    <loc>http://c-dm.fr/fr/expertise/mes-competences/</loc><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-services/" /><changefreq>weekly</changefreq>
   </url><url>
-    <loc>http://c-dm.fr/fr/conseil/votre-situation/</loc><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/votre-situation/" /><changefreq>weekly</changefreq>
+    <loc>http://c-dm.fr/fr/expertise/mes-services/</loc><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/conseil/mes-services/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/votre-situation/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-competences/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/fr/expertise/mes-services/" /><changefreq>weekly</changefreq>
   </url><url>
     <loc>http://c-dm.fr/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/" /><xhtml:link rel="alternate" hreflang="x-default" href="http://c-dm.fr/" /><changefreq>weekly</changefreq>
-  </url><url>
-    <loc>http://c-dm.fr/fr/jekyll/update/2019/02/08/bienvenue/</loc><xhtml:link rel="alternate" hreflang="fr" href="http://c-dm.fr/fr/jekyll/update/2019/02/08/bienvenue/" /><changefreq>weekly</changefreq>
   </url></urlset>
